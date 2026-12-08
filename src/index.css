@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-canvas: #F5F5F7;
+    --bg-surface: #FFFFFF;
+    --bg-subtle: #F5F5F7;
+    --bg-muted: #FAFAFC;
+    --bg-hover: #F5F8FC;
+    --bg-header: rgba(255, 255, 255, 0.85);
+    --border-hairline: #E5E5EA;
+    --border-input: #D2D2D7;
+    --text-primary: #1D1D1F;
+    --text-secondary: #6E6E73;
+    --accent: #0071E3;
+    --accent-hover: #0062C4;
+    --accent-soft: #EAF2FD;
+    --accent-soft-text: #0071E3;
+    --ok-bg: #EAF7EE;
+    --ok-text: #1D7A46;
+    --warn-bg: #FFF4E5;
+    --warn-border: #F2D091;
+    --warn-text: #9A5B00;
+    --err-bg: #FDECEC;
+    --err-border: #F5C2C7;
+    --err-text: #C92A2A;
+
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--text-primary);
+    background-color: var(--bg-canvas);
+  }
+
+  :root.dark {
+    --bg-canvas: #0F1115;
+    --bg-surface: #1C1C1E;
+    --bg-subtle: #2C2C2E;
+    --bg-muted: #242426;
+    --bg-hover: #252A34;
+    --bg-header: rgba(28, 28, 30, 0.85);
+    --border-hairline: #2C2C2E;
+    --border-input: #3A3A3C;
+    --text-primary: #F5F5F7;
+    --text-secondary: #A1A1A6;
+    --accent: #0A84FF;
+    --accent-hover: #2997FF;
+    --accent-soft: rgba(10, 132, 255, 0.16);
+    --accent-soft-text: #64B5FF;
+    --ok-bg: rgba(50, 215, 75, 0.14);
+    --ok-text: #32D74B;
+    --warn-bg: rgba(255, 159, 10, 0.16);
+    --warn-border: rgba(255, 159, 10, 0.35);
+    --warn-text: #FFB340;
+    --err-bg: rgba(255, 69, 58, 0.16);
+    --err-border: rgba(255, 69, 58, 0.35);
+    --err-text: #FF6961;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    -webkit-font-smoothing: antialiased;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
